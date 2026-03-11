@@ -1,0 +1,12 @@
+# Ignore data and python environments
+venv/
+__pycache__/
+*.pyc
+data/player_data/*
+!data/player_data/README.md
+
+# Ignore OS files
+.DS_Store
+
+# Include minimaps just in case they are referenced explicitly
+!data/player_data/minimaps/
